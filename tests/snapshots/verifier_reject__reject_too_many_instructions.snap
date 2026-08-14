@@ -1,0 +1,8 @@
+---
+source: tests/verifier_reject.rs
+expression: "&err"
+---
+TooManyInstructions {
+    actual: 1000001,
+    max_bytes: 8000000,
+}

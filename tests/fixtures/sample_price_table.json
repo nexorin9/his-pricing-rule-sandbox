@@ -1,0 +1,90 @@
+{
+  "version": "2026-Q3",
+  "currency_unit": "cents",
+  "items": [
+    {
+      "item_code": 1001,
+      "name": "常规门诊诊查费",
+      "price_cents": 1500,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 1002,
+      "name": "急诊诊查费",
+      "price_cents": 2500,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 1003,
+      "name": "住院诊查费（日）",
+      "price_cents": 1800,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 2001,
+      "name": "血常规检查",
+      "price_cents": 1800,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 2002,
+      "name": "尿常规检查",
+      "price_cents": 1200,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 2003,
+      "name": "生化全套",
+      "price_cents": 18000,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 3001,
+      "name": "胸片 DR 拍片",
+      "price_cents": 4500,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 3002,
+      "name": "腹部超声常规",
+      "price_cents": 6000,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 3003,
+      "name": "心脏彩超",
+      "price_cents": 12000,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 4001,
+      "name": "静脉输液（成人）",
+      "price_cents": 2200,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 4002,
+      "name": "肌肉注射",
+      "price_cents": 800,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    },
+    {
+      "item_code": 5001,
+      "name": "住院床位费（三人间，日）",
+      "price_cents": 4500,
+      "price_version": 7,
+      "effective_from": "2026-07-01"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+---
+source: tests/verifier_reject.rs
+expression: "&err"
+---
+FieldNotAllowed {
+    insn_index: 0,
+    opc: 32,
+    field_id: 99,
+    allowed: [
+        2,
+        3,
+        4,
+    ],
+    hint: "字段 99 不在白名单（已声明：[2, 3, 4]）。建议将该字段加入白名单后重试。",
+}

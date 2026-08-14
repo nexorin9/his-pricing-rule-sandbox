@@ -1,0 +1,38 @@
+# Sensitive / runtime / build artifacts
+.env
+.env.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+.nuxt/
+dist/
+build/
+coverage/
+
+# Rust
+target/
+
+# Runtime data / logs
+data/
+logs/
+tmp/
+temp/
+.cache/
+
+# Round metadata (not for GitHub)
+score.json
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

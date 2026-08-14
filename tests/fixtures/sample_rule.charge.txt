@@ -1,0 +1,24 @@
+# HIS 价表规则：门诊收费（取价 → 查医保比例 → 按比例计算 → 累加 → 判断限价 → EXIT）
+#
+# 字段访问白名单声明（基于 RuleContext 的 field_by_id）：
+#   1=visit_id, 2=item_code, 3=price_version,
+#   4=insurance_category, 5=prepayment
+# allow: 2 3 4 5
+
+# 1) 取 HIS 价（cents）→ r1
+OP_LOAD_PRICE r1, field_id=2 version=3
+
+# 2) 查医保目录：按 item_code 取出报销比例（百分比，1-100）→ r2
+OP_LOAD_INSURANCE r2, item=2 category=4
+
+# 3) r0 := r1 * percent/100（按比例折算；percent=80 即 r2=80 时的等效数值）
+OP_MUL_PERCENT r0, src=r1 percent=80
+
+# 4) r0 := r0 + helper(H_CALC_PREPAYMENT, visit_id, 0, 0, 0)（扣减预交金影响：此处示例累加）
+OP_CALL r0, key=3 arg1=1 arg2=0 arg3=0 arg4=0
+
+# 5) 限价保护：若 r0 > 上限 50000 分则裁剪
+OP_LIMIT r0, src=r0 cap=50000
+
+# 6) 必须以 EXIT 结尾，r0 即 amount_cents
+OP_EXIT r0, value=0

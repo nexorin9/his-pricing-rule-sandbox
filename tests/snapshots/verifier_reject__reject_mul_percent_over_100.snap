@@ -1,0 +1,9 @@
+---
+source: tests/verifier_reject.rs
+expression: "&err"
+---
+BytecodeRejected {
+    insn_index: 0,
+    opc: 34,
+    reason: "OP_MUL_PERCENT imm=200 越界（期望 1..=100）",
+}

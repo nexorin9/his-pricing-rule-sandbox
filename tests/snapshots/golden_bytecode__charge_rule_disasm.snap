@@ -1,0 +1,5 @@
+---
+source: tests/golden_bytecode.rs
+expression: disasm
+---
+"OP_LOAD_PRICE     r1, imm=2\nOP_LOAD_INSURANCE r2, imm=2\nOP_MUL_PERCENT    r0, src=r1 imm=80\nOP_CALL           r0, key=3\nOP_LIMIT          r0, src=r0 imm=50000\nEXIT（程序终止）    r0, value=0"

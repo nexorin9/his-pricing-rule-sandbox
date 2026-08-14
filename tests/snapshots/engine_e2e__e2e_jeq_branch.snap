@@ -1,0 +1,9 @@
+---
+source: tests/engine_e2e.rs
+expression: outcome
+---
+ExecOutcome {
+    amount_cents: 32776,
+    steps: 4,
+    helper_calls: 1,
+}

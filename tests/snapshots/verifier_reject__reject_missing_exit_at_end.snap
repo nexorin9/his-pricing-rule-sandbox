@@ -1,0 +1,7 @@
+---
+source: tests/verifier_reject.rs
+expression: "&err"
+---
+MissingExit {
+    last_opc: 32,
+}

@@ -1,0 +1,9 @@
+---
+source: tests/verifier_reject.rs
+expression: "&err"
+---
+BytecodeRejected {
+    insn_index: 0,
+    opc: 36,
+    reason: "OP_LIMIT imm=0 越界（期望 1..=1_000_000）",
+}

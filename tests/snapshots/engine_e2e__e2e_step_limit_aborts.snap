@@ -1,0 +1,7 @@
+---
+source: tests/engine_e2e.rs
+expression: err
+---
+StepLimitExceeded {
+    max_steps: 10,
+}

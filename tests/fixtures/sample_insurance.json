@@ -1,0 +1,23 @@
+{
+  "version": "2026-Q3",
+  "categories": [
+    { "category_id": 1, "name": "甲类", "default_ratio": 100, "self_pay": false },
+    { "category_id": 2, "name": "乙类", "default_ratio": 80,  "self_pay": false },
+    { "category_id": 3, "name": "自付", "default_ratio": 0,   "self_pay": true  },
+    { "category_id": 4, "name": "限价", "default_ratio": 60,  "self_pay": false, "cap_cents": 50000 }
+  ],
+  "items": [
+    { "item_code": 1001, "category_id": 1, "ratio": 100, "cap_cents": null },
+    { "item_code": 1002, "category_id": 1, "ratio": 100, "cap_cents": null },
+    { "item_code": 1003, "category_id": 2, "ratio": 80,  "cap_cents": null },
+    { "item_code": 2001, "category_id": 1, "ratio": 100, "cap_cents": null },
+    { "item_code": 2002, "category_id": 1, "ratio": 100, "cap_cents": null },
+    { "item_code": 2003, "category_id": 2, "ratio": 70,  "cap_cents": null },
+    { "item_code": 3001, "category_id": 2, "ratio": 80,  "cap_cents": null },
+    { "item_code": 3002, "category_id": 2, "ratio": 80,  "cap_cents": null },
+    { "item_code": 3003, "category_id": 4, "ratio": 60,  "cap_cents": 80000 },
+    { "item_code": 4001, "category_id": 1, "ratio": 100, "cap_cents": null },
+    { "item_code": 4002, "category_id": 1, "ratio": 100, "cap_cents": null },
+    { "item_code": 5001, "category_id": 3, "ratio": 0,   "cap_cents": null }
+  ]
+}

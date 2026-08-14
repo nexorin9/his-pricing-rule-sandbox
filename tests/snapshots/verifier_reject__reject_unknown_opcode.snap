@@ -1,0 +1,9 @@
+---
+source: tests/verifier_reject.rs
+expression: "&err"
+---
+BytecodeRejected {
+    insn_index: 0,
+    opc: 127,
+    reason: "未知 opcode 0x7f",
+}
